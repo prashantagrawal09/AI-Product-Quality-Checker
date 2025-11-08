@@ -1,0 +1,4 @@
+order_id ,product_name    ,customer_image_path      ,catalog_image_path
+    1001 ,Nike Red Shoes  ,sample_data/defect_1.png ,sample_data/ok_1.jpg
+    1002 ,Adidas Slippers ,sample_data/defect_2.jpg ,sample_data/ok_2.jpg
+    1003 ,Ferrari T-Shirt ,sample_data/ok_3_.jpg    ,sample_data/ok_3.jpg

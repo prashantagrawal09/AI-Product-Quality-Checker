@@ -1,0 +1,37 @@
+[
+  {
+    "product_match": true,
+    "predicted_product_name": "Nike Red Shoes",
+    "defect_present": true,
+    "defect_types": [
+      "scratch"
+    ],
+    "defect_severity": "minor",
+    "confidence_0to1": 0.85,
+    "reasoning_brief": "The product matches the expected name and catalog image, but there is a visible scratch on the shoe.",
+    "order_id": 1001,
+    "product_name_input": "Nike Red Shoes"
+  },
+  {
+    "product_match": false,
+    "predicted_product_name": "Adidas Sneakers",
+    "defect_present": false,
+    "defect_types": [],
+    "defect_severity": "none",
+    "confidence_0to1": 0.95,
+    "reasoning_brief": "The image shows Adidas sneakers, which do not match the expected product name of Adidas slippers.",
+    "order_id": 1002,
+    "product_name_input": "Adidas Slippers"
+  },
+  {
+    "product_match": true,
+    "predicted_product_name": "Ferrari T-Shirt",
+    "defect_present": false,
+    "defect_types": [],
+    "defect_severity": "none",
+    "confidence_0to1": 0.95,
+    "reasoning_brief": "The customer image matches the expected product name and catalog reference image with no visible defects.",
+    "order_id": 1003,
+    "product_name_input": "Ferrari T-Shirt"
+  }
+]

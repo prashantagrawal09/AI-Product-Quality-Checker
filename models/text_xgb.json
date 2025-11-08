@@ -1,0 +1,42 @@
+{
+  "feature_pipeline": "TF-IDF -> LSA embeddings (dim=300)",
+  "val_size": 0.2,
+  "random_state": 42,
+  "labels": [
+    "negative",
+    "positive"
+  ],
+  "report": {
+    "accuracy": 0.900742741390952,
+    "precision": [
+      0.8888888888888888,
+      0.901509705248023
+    ],
+    "recall": [
+      0.3686635944700461,
+      0.9920886075949367
+    ],
+    "f1": [
+      0.5211726384364821,
+      0.9446327683615819
+    ],
+    "support": [
+      217,
+      1264
+    ],
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "confusion_matrix": [
+      [
+        80,
+        137
+      ],
+      [
+        10,
+        1254
+      ]
+    ]
+  }
+}
